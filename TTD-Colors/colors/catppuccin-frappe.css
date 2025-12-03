@@ -1,0 +1,74 @@
+:root {
+  /* Catppuccin Frappe */
+  /*
+  --TTD-colors-rosewater: #f2d5cf;
+  --TTD-colors-flamingo: #eebebe;
+  --TTD-colors-pink: #f4b8e4;
+  --TTD-colors-mauve: #ca9ee6;
+  --TTD-colors-red: #e78284;
+  --TTD-colors-maroon: #ea999c;
+  --TTD-colors-peach: #ef9f76;
+  --TTD-colors-yellow: #e5c890;
+  --TTD-colors-green: #a6d189;
+  --TTD-colors-teal: #81c8be;
+  --TTD-colors-sky: #99d1db;
+  --TTD-colors-sapphire: #85c1dc;
+  --TTD-colors-blue: #8caaee;
+  --TTD-colors-lavender: #babbf1;
+  --TTD-colors-text: #c6d0f5;
+  --TTD-colors-subtext1: #b5bfe2;
+  --TTD-colors-subtext0: #a5adce;
+  --TTD-colors-overlay2: #949cbb;
+  --TTD-colors-overlay1: #838ba7;
+  --TTD-colors-overlay0: #737994;
+  --TTD-colors-surface2: #626880;
+  --TTD-colors-surface1: #51576d;
+  --TTD-colors-surface0: #414559;
+  --TTD-colors-base: #303446;
+  --TTD-colors-mantle: #292c3c;
+  --TTD-colors-crust: #232634;
+  */
+
+    /* Mantle Base S0 O0 ST0, T */
+  --TTD-colors-color0: #292c3c;
+  --TTD-colors-color1: #303446;
+  --TTD-colors-color2: #414559;
+  --TTD-colors-color3: #737994;
+  --TTD-colors-color4: #a5adce;
+  --TTD-colors-color5: #c6d0f5;
+
+    /* accents */
+  --TTD-HS-Color-IconDownload: #babbf1;
+  --TTD-HS-Color-IconPlay: #a6d189;
+  --TTD-HS-Color-MissingHeroAnimation1: #e78284;
+  --TTD-HS-Color-MissingHeroAnimation2: #8caaee;
+
+  --TTD-Navbar-BatteryIcon-Full: #eebebe;
+  --TTD-Navbar-BatteryIcon-High: #a6d189;
+  --TTD-Navbar-BatteryIcon-Low: #e78284;
+
+  --TTD-Avatar-Color-Online: #8caaee;
+  --TTD-Avatar-Color-Away: #e5c890;
+  --TTD-Avatar-Color-Ingame: #ca9ee6;
+
+  /* full color control */
+  --TTD-Navbar-Light: var(--TTD-colors-color5);
+  --TTD-Navbar-Dark: var(--TTD-colors-color0);
+  --TTD-Navbar-Hover: var(--TTD-colors-color3);
+  --TTD-Navbar-SearchBarPlaceHolderText: var(--TTD-colors-color4);
+  --TTD-Navbar-SearchBarCaret: var(--TTD-colors-color1);
+
+  --TTD-HS-Color-Background: var(--TTD-colors-color1);
+  --TTD-HS-Color-GameLabelBackground: var(--TTD-colors-color2);
+  --TTD-HS-Color-GameLabel: var(--TTD-colors-color5);
+  --TTD-HS-Color-GameLabelSub: var(--TTD-colors-color4);
+  --TTD-HS-Color-IconPlay: var(--TTD-colors-accent1);
+  
+  --TTD-HS-Color-CarouselBackgroundEven: var(--TTD-colors-color2);
+  --TTD-HS-Color-CarouselBackgroundOdd: var(--TTD-colors-color0);
+  --TTD-HS-Color-MissingHero: var(--TTD-colors-color0);
+
+  --TTD-HS-BallSize: 30px;
+  --TTD-HS-HeroWidth: 854px;
+  --TTD-HS-HeroHeight: 254px;
+}

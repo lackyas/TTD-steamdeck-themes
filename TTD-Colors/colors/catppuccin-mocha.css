@@ -1,0 +1,53 @@
+:root {
+  /* Catppuccin Mocha */
+  /*
+  --TTD-colors-rosewater: #f5e0dc;
+  --TTD-colors-flamingo: #f2cdcd;
+  --TTD-colors-pink: #f5c2e7;
+  --TTD-colors-mauve: #cba6f7;
+  --TTD-colors-red: #f38ba8;
+  --TTD-colors-maroon: #eba0ac;
+  --TTD-colors-peach: #fab387;
+  --TTD-colors-yellow: #f9e2af;
+  --TTD-colors-green: #a6e3a1;
+  --TTD-colors-teal: #94e2d5;
+  --TTD-colors-sky: #89dceb;
+  --TTD-colors-sapphire: #74c7ec;
+  --TTD-colors-blue: #89b4fa;
+  --TTD-colors-lavender: #b4befe;
+  --TTD-colors-text: #cdd6f4;
+  --TTD-colors-subtext1: #bac2de;
+  --TTD-colors-subtext0: #a6adc8;
+  --TTD-colors-overlay2: #9399b2;
+  --TTD-colors-overlay1: #7f849c;
+  --TTD-colors-overlay0: #6c7086;
+  --TTD-colors-surface2: #585b70;
+  --TTD-colors-surface1: #45475a;
+  --TTD-colors-surface0: #313244;
+  --TTD-colors-base: #1e1e2e;
+  --TTD-colors-mantle: #181825;
+  --TTD-colors-crust: #11111b;
+  */
+
+    /* Mantle Base S0 O0 ST0, T */
+  --TTD-colors-color0: #181825;
+  --TTD-colors-color1: #1e1e2e;
+  --TTD-colors-color2: #313244;
+  --TTD-colors-color3: #6c7086;
+  --TTD-colors-color4: #a6adc8;
+  --TTD-colors-color5: #cdd6f4;
+
+  /* accents */
+  --TTD-HS-Color-IconDownload: #b4befe;
+  --TTD-HS-Color-IconPlay: #a6e3a1;
+  --TTD-HS-Color-MissingHeroAnimation1: #f38ba8;
+  --TTD-HS-Color-MissingHeroAnimation2: #89b4fa;
+
+  --TTD-Navbar-BatteryIcon-Full: #f2cdcd;
+  --TTD-Navbar-BatteryIcon-High: #a6e3a1;
+  --TTD-Navbar-BatteryIcon-Low: #f38ba8;
+
+  --TTD-Avatar-Color-Online: #89b4fa;
+  --TTD-Avatar-Color-Away: #f9e2af;
+  --TTD-Avatar-Color-Ingame: #94e2d5;
+}

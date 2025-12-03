@@ -1,0 +1,122 @@
+/* Remove hovered game glow */
+.gpfocuswithin~.basicgamecarousel_CarouselCapsuleBackgroundGlow,
+:hover~.basicgamecarousel_CarouselCapsuleBackgroundGlow, 
+.basicgamecarousel_CarouselCapsuleBackgroundGlow {
+  display: none;
+}
+
+div.basicgamecarousel_BasicGameCarousel {
+    top: 219px;
+    height: 200px !important;
+    padding-top: 0px;
+    padding-bottom: 0;
+    padding-left: unset;
+    padding-right: unset;
+    margin-top: unset;
+}
+
+h2.gamepadhomerecentgames_RecentGamesHeader {
+    display: none;
+}
+
+/* Remove hovered border */
+div.appportrait_LibraryItemBox.appportrait_Portrait, div.appportrait_LibraryItemBox, div.appportrait_LibraryItemBox.appportrait_Portrait.Focusable:focus, div.appportrait_LibraryItemBox.appportrait_Portrait.Focusable:focus-visible {
+    animation: unset;
+    box-shadow: unset !important;
+    outline-color: unset;
+    outline-offset: unset;
+    outline-style: unset;
+    outline-width: unset;
+}
+
+div[data-id="GoToLibrary"]:focus-visible {
+    outline-color: unset;
+    outline-offset: unset;
+    outline-style: unset;
+    outline-width: unset;
+}
+
+div.focusring_FocusRing {
+    display: none;
+    height: none;
+    width: none;
+}
+
+/* icons */
+div.avatarHolder:not(.header_Avatar) {
+    display: none;
+}
+
+div.appportrait_LibraryBottomItems {
+    display: none;
+}
+
+/* padding etc */
+div.gamepadhome_RecentSection,
+div.ReactVirtualized__Grid__innerScrollContainer,
+div.ReactVirtualized__Grid__innerScrollContainer > div {
+    height: 200px !important;
+}
+
+div.basicgamecarousel_BasicGameCarouselItem,
+:not([data-id="GoToLibrary"]) > div > div.basicgamecarousel_BasicGameCarouselItemMediaContainer {
+    height: unset !important;
+}
+
+div.ReactVirtualized__Grid__innerScrollContainer > div:not(:last-child) {
+    margin-right: unset !important;
+}
+
+/* Text based entries */
+.libraryassetimage_LandscapeImage > span.libraryassetimage_Title,
+span.libraryassetimage_Title {
+    color: var(--TTD-HS-Color-GameLabel);
+    text-shadow: var(--TTD-HS-Color-GameLabel);
+    -webkit-text-fill-color: var(--TTD-HS-Color-GameLabel);
+    background: unset;
+    background-color: unset;
+    background-image: unset;
+
+    display: flex;
+    width: unset;
+    height: unset;
+    font-size: 13px;
+    writing-mode: vertical-rl;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+div.gpfocus > div > span.libraryassetimage_Title {
+    writing-mode: unset;
+    font-size: 20px;   
+}
+
+/* Backgrounds for non-games/non-steam games */
+div.ReactVirtualized__Grid__innerScrollContainer > div:nth-child(1) > div > div > div > div > div > div:has(img[src^="data:image/png;base64"]),
+div.basicgamecarousel_TextBoxCarouselContents.basicgamecarousel_BasicGameCarouselItemMediaContainer {
+    color: var(--TTD-HS-Color-GameLabel);
+    background-color: var(--TTD-HS-Color-CarouselBackgroundOdd);
+    background-image: unset;
+}
+
+div.ReactVirtualized__Grid__innerScrollContainer > div > div > div > div > div > div > div > img[src="/images/defaultappimage.png"],
+div.ReactVirtualized__Grid__innerScrollContainer > div:nth-child(1) > div > div > div > div > div > div > img[src^="data:image/png;base64"] {
+    display: none;
+}
+
+div.ReactVirtualized__Grid__innerScrollContainer > div:nth-child(even) > div > div > div > div > div > div:has(img[src="/images/defaultappimage.png"]) {
+    background-color: var(--TTD-HS-Color-CarouselBackgroundEven);
+}
+
+div.ReactVirtualized__Grid__innerScrollContainer > div:nth-child(odd) > div > div > div > div > div > div:has(img[src="/images/defaultappimage.png"]),
+div.ReactVirtualized__Grid__innerScrollContainer > div:nth-child(1) > div > div > div > div > div > div:has(img[src^="data:image/png;base64"]) {
+    background-color: var(--TTD-HS-Color-CarouselBackgroundOdd);
+}
+
+/* Remove shine animation */
+.BasicUI .appportrait_LibraryItemBox_WYgDg::after,
+.BasicUI .appportrait_LibraryItemBox_WYgDg:focus::after {
+    background-color: unset !important;
+    animation: unset !important;
+}

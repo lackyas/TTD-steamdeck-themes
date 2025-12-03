@@ -1,0 +1,92 @@
+/* Game cover hero */
+div.gamepadhomerecentgames_RecentGamesBackgroundImages > div.gamepadhomerecentgames_RecentGamesBackground {
+    object-fit: cover;
+    object-position: center;
+    width: 100vw;
+    height: unset;
+    opacity: 100%;
+    filter: brightness(100%);
+    animation: unset;
+    -webkit-box-reflect: below;
+}
+
+div.gamepadhomerecentgames_RecentGamesBackground > img {
+    filter: brightness(100%);
+}
+
+.gamepadhomerecentgames_RecentGamesBackgroundImages {
+    -webkit-mask-image: none!important;
+    mask-image: none;
+}
+
+.gamepadhomerecentgames_RecentGamesBackgroundContainer, .gamepadhomerecentgames_RecentGamesBackgroundImages {
+    -webkit-mask-image: none!important;
+    mask-image: none;
+}
+
+img.gamepadhomerecentgames_RecentGamesBackgroundImage {
+    transition-property: opacity;
+}
+
+/* Backgrounds for non-games/non-steam games */
+img[src="/images/defaultappimage.png"].gamepadhomerecentgames_RecentGamesBackgroundImage {
+    display: none;
+}
+
+/* Animated Hero for games missing one */
+div.gamepadhomerecentgames_RecentGamesBackgroundContainer {
+    background-color: var(--TTD-HS-Color-MissingHero);
+    background-image: unset;
+
+    height: 254px;
+    width: 854px;
+
+    overflow: hidden;
+}
+
+div.gamepadhomerecentgames_RecentGamesBackgroundImages::before{
+    content: var(--TTD-HS-DoAnimation);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--TTD-HS-BallSize);
+    height: var(--TTD-HS-BallSize);
+    
+    border-radius: calc(var(--TTD-HS-BallSize) / 2);
+    background-color: var(--TTD-HS-Color-MissingHeroAnimation1);
+
+    animation: bounceBall 8s infinite linear; 
+    animation-delay: -4s; 
+}
+
+div.gamepadhomerecentgames_RecentGamesBackgroundContainer::before {
+    content: var(--TTD-HS-DoAnimation);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--TTD-HS-BallSize);
+    height: var(--TTD-HS-BallSize);
+
+    border-radius: calc(var(--TTD-HS-BallSize) / 2);
+    background-color: var(--TTD-HS-Color-MissingHeroAnimation2);
+
+    animation: bounceBall 9s infinite linear;
+}
+
+@keyframes bounceBall {
+    0% {
+        transform: translate(0px, calc((var(--TTD-HS-HeroHeight) - var(--TTD-HS-BallSize)) / 2)); 
+    }
+    25% {
+        transform: translate(calc((var(--TTD-HS-HeroWidth) - var(--TTD-HS-BallSize)) / 2), 0px);
+    }
+    50% {
+        transform: translate(calc(var(--TTD-HS-HeroWidth) - var(--TTD-HS-BallSize)), calc((var(--TTD-HS-HeroHeight) - var(--TTD-HS-BallSize)) / 2));
+    }
+    75% {
+        transform: translate(calc((var(--TTD-HS-HeroWidth) - var(--TTD-HS-BallSize)) / 2), calc(var(--TTD-HS-HeroHeight) - var(--TTD-HS-BallSize)));
+    }
+    100% {
+        transform: translate(0px, calc((var(--TTD-HS-HeroHeight) - var(--TTD-HS-BallSize)) / 2)); 
+    }
+}

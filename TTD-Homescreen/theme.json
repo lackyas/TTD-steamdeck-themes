@@ -1,0 +1,51 @@
+{
+    "name": "TTD Homescreen",
+    "display_name": "TTD Homescreen",
+    "version": "v0.1",
+    "author": "The Third Door",
+    "manifest_version": 9,
+    "flags": [
+        "REQUIRE_NAV_PATCH"
+    ],
+    "tabs": {
+        "default": ["SP"]
+    },
+    "inject": {
+        "shared.css": [],
+        "elements/hero.css": [],
+        "elements/carousel.css": [],
+        "elements/game_labels.css": []
+    },
+    "patches": {
+        "Arrangement": {
+            "default": "Hero Label Carousel",
+            "type": "dropdown",
+            "values": {
+                "Hero Label Carousel": {"arrangements/hero_label_carousel.css": []},
+                "Hero Carousel Label": {"arrangements/hero_carousel_label.css": []}
+            }
+        },
+        "Animate Default Hero": {
+            "default": "Yes",
+            "type": "checkbox",
+            "values": {
+                "Yes": {"--TTD-HS-DoAnimation": ["''", "SP"]},
+                "No": {"--TTD-HS-DoAnimation": ["none", "SP"]}
+            }
+        }
+    },
+    "dependencies": {
+        "Darken Unfocused Games": {
+            "Apply": "Globally",
+            "Brighntess": "0.7",
+            "Saturation": "0.4"
+        },
+        "HideFamilyLibraryCount": {},
+        "no_home_tabs": {},
+        "TTD Colors": {},
+        "Single Page Homescreen": {
+            "Limit games": "21",
+            "Style": "Flat"
+        }
+    }
+}

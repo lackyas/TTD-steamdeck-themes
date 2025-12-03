@@ -1,0 +1,8 @@
+div.gamepadui_BasicHome.gamepadui_OpaqueBackground {
+    background-image: none;
+    background-color: var(--TTD-HS-Color-Background);
+}
+
+div.footer_BasicFooter {
+    display: none;
+}

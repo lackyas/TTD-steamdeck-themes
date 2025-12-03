@@ -1,0 +1,24 @@
+:root {
+  /* Pastel Dreamland */
+    /* Mantle Base S0 O0 ST0, T */
+  --TTD-colors-color0: #cdb4db;
+  --TTD-colors-color1: #ffc8dd;
+  --TTD-colors-color2: #ffafcc;
+  --TTD-colors-color3: #fffffc;
+  --TTD-colors-color4: #a2d2ff;
+  --TTD-colors-color5: #bde0fe;
+
+    /* accents */
+  --TTD-HS-Color-IconDownload: #cdb4db;
+  --TTD-HS-Color-IconPlay: #caffbf;
+  --TTD-HS-Color-MissingHeroAnimation1: #ffafcc;
+  --TTD-HS-Color-MissingHeroAnimation2: #bde0fe;
+
+  --TTD-Navbar-BatteryIcon-Full: #fffffc;
+  --TTD-Navbar-BatteryIcon-High: #caffbf;
+  --TTD-Navbar-BatteryIcon-Low: #ffadad;
+
+  --TTD-Avatar-Color-Online: #a2d2ff;
+  --TTD-Avatar-Color-Away: #fdffb6;
+  --TTD-Avatar-Color-Ingame: #caffbf;
+}

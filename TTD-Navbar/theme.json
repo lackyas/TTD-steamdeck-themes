@@ -1,0 +1,29 @@
+{
+    "name": "TTD Navbar",
+    "display_name": "TTD Navbar",
+    "version": "v0.1",
+    "author": "The Third Door",
+    "manifest_version": 9,
+    "flags": [
+        "REQUIRE_NAV_PATCH"
+    ],
+    "tabs": {
+        "default": ["SP"]
+    },
+    "inject": {
+        "shared.css": []
+    },
+    "patches": {
+        "Hide Header": {
+            "default": "Yes",
+            "type": "checkbox",
+            "values": {
+                "Yes": {"--TTD-Navbar-DisplayState": ["none", "SP"]},
+                "No": {"--TTD-Navbar-DisplayState": ["flex", "SP"]}
+            }
+        }
+    },
+    "dependencies": {
+        "TTD Colors": {}
+    }
+}

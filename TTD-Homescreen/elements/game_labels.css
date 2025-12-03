@@ -1,0 +1,48 @@
+/* Game labels */
+div.marquee_Content {
+    color: var(--TTD-HS-Color-GameLabel);
+}
+div.basicgamecarousel_SubMessage > div:not([class]) {
+    color: var(--TTD-HS-Color-GameLabelSub);
+}
+div.basicgamecarousel_ActionIcon { /* download icon */
+    color: var(--TTD-HS-Color-IconDownload);
+}
+div.basicgamecarousel_Play > div.basicgamecarousel_ActionIcon {
+    color: var(--TTD-HS-Color-IconPlay);
+}
+
+div.basicgamecarousel_CarouselGameLabelWrapper {
+    position: fixed;
+    /* 1. Stretch the positioning boundaries to the whole screen */
+    inset: 0; 
+    /* 2. Shrink the element back to its natural size */
+    width: 100vw !important;
+    height: fit-content;
+    /* 3. Auto margins will perfectly center it within the inset area */
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+    z-index: 10000;
+    transition-property: opacity;
+    padding-top: 0;
+    margin-top: 222px;
+    margin-bottom: 18px;
+    background-color: var(--TTD-HS-Color-GameLabelBackground);
+}
+
+div.basicgamecarousel_CarouselGameLabel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    
+}
+
+div.appportrait_PortraitMessage {
+    display: flex;         /* Turns the container into a flexbox */
+    flex-direction: row;   /* Forces children to sit side-by-side (default) */
+    align-items: center;   /* Vertically aligns the items in the middle */
+    gap: 10px;             /* Adds space between the two divs (optional) */
+}
+

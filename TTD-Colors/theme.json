@@ -1,0 +1,42 @@
+{
+    "name": "TTD Colors",
+    "display_name": "TTD Colors2",
+    "version": "v1.0",
+    "author": "The Third Door",
+    "manifest_version": 9,
+    "inject": {
+        "colors/__blank.css": ["QuickAccess", "SP", "MainMenu"]
+    },
+    "patches": {
+        "Color Preset": {
+            "default": "Catppuccin macchiato",
+            "type": "dropdown",
+            "values": {
+                "Catppuccin mocha": {
+                    "colors/catppuccin-mocha.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Catppuccin macchiato": {
+                    "colors/catppuccin-macchiato.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Catppuccin frappe": {
+                    "colors/catppuccin-frappe.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Catppuccin latte": {
+                    "colors/catppuccin-latte.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Pastel Dreamland": {
+                    "colors/pastel-dreamland.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Majestic Lavender Dreams": {
+                    "colors/majestic-lavender-dreams.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "LTT": {
+                    "colors/LTT.css": ["QuickAccess", "SP", "MainMenu"]
+                },
+                "Pretty In Pink": {
+                    "colors/pretty-in-pink.css": ["QuickAccess", "SP", "MainMenu"]
+                }
+            }
+        }
+    }
+}

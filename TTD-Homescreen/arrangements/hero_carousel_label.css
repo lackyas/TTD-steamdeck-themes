@@ -1,0 +1,13 @@
+/* Game cover hero */
+div.gamepadhomerecentgames_RecentGamesBackgroundImages > div.gamepadhomerecentgames_RecentGamesBackground {
+    margin-top: 0px;
+}
+
+div.basicgamecarousel_BasicGameCarousel {
+    top: 219px;
+}
+
+div.basicgamecarousel_CarouselGameLabelWrapper {
+    margin-top: 222px;
+    margin-bottom: 18px;
+}

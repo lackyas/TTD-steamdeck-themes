@@ -1,0 +1,24 @@
+:root {
+  /*  */
+    /* Mantle Base S0 O0 ST0, T */
+  --TTD-colors-color0: #000000;
+  --TTD-colors-color1: #000000;
+  --TTD-colors-color2: #292929;
+  --TTD-colors-color3: #ffffff;
+  --TTD-colors-color4: #ffffff;
+  --TTD-colors-color5: #fa591e;
+
+    /* accents */
+  --TTD-HS-Color-IconDownload: #fa591e;
+  --TTD-HS-Color-IconPlay: #fa591e;
+  --TTD-HS-Color-MissingHeroAnimation1: #fa591e;
+  --TTD-HS-Color-MissingHeroAnimation2: #fa591e;
+
+  --TTD-Navbar-BatteryIcon-Full: #292929;
+  --TTD-Navbar-BatteryIcon-High: #292929;
+  --TTD-Navbar-BatteryIcon-Low: #292929;
+
+  --TTD-Avatar-Color-Online: #fa591e;
+  --TTD-Avatar-Color-Away: #fa591e;
+  --TTD-Avatar-Color-Ingame: #fa591e;
+}

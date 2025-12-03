@@ -1,0 +1,99 @@
+/* toggle sections */
+#header:not(.gpfocuswithin) {
+    display: var(--TTD-Navbar-DisplayState);
+}
+
+div.avatarHolder.header_Avatar {
+    display: flex;
+}
+
+/* recolor general header elements */
+.searchbar_SearchAndTitleContainer.searchbar_ForceExpanded:not(.gpfocuswithin) .searchbar_SearchFieldBackground.searchbar_WhiteBackground,
+div.searchbar_SearchAndTitleContainer.searchbar_ShowingSearch:not(.searchbar_VR):hover,
+div.header_HeaderItem.header_Clickable:hover {
+    background-color: var(--TTD-Navbar-Hover);
+}
+
+div.searchbar_SearchAndTitleContainer.gpfocuswithin,
+div.searchbar_SearchFieldBackground.gpfocuswithin > svg.searchbar_SearchIconLeft {
+    color: var(--TTD-Navbar-Dark);
+}
+
+div.header_HeaderItem#header_profile,
+div.searchbar_WhiteBackground.searchbar_SearchFieldBackground,
+div.searchbar_SearchFieldBackground > svg.searchbar_SearchIconLeft,
+div.searchbar_SearchAndTitleContainer,
+div.header_Clock:not(.header_DashboardBar),
+div.header_BatteryIcon,
+div.header_NotificationsIcon,
+div.header_WirelessIcon {
+    color: var(--TTD-Navbar-Light);
+    border-radius: 0 0 20px 20px;
+}
+
+div.gpfocuswithin > div.searchbar_WhiteBackground.searchbar_SearchFieldBackground,
+div.header_HeaderItem#header_profile.gpfocuswithin,
+div.searchbar_SearchFieldBackground.gpfocuswithin,
+div.header_BatteryIcon.gpfocuswithin,
+div.header_NotificationsIcon.gpfocuswithin,
+div.header_WirelessIcon.gpfocuswithin {
+    background-color: var(--TTD-Navbar-Light);
+    color: var(--TTD-Navbar-Dark);
+}
+
+input.searchbar_WhiteBackground {
+    color: var(--TTD-Navbar-Dark) !important;
+}
+
+/* recolor colored icons */
+rect[fill="#E01D79"] {
+    fill: var(--TTD-Navbar-BatteryIcon-Low);
+}
+
+rect[fill="#59BF40"] {
+    fill: var(--TTD-Navbar-BatteryIcon-High);
+}
+
+path[fill="#59BF40"] {
+    fill: var(--TTD-Navbar-BatteryIcon-Full)
+}
+
+
+
+div._2HXdbihGflFicz2hg8UNEV.online > div > div > div.avatarStatus {
+    background-color: var(--TTD-Avatar-Color-Online);
+}
+
+div._2HXdbihGflFicz2hg8UNEV.awayOrSnooze > div > div > div.avatarStatus {
+    background-color: var(--TTD-Avatar-Color-Away);
+}
+
+div._2HXdbihGflFicz2hg8UNEV.ingame > div > div > div.avatarStatus {
+    background-color: var(--TTD-Avatar-Color-Ingame);
+}
+div.searchbar_SearchAndTitleContainer > svg.searchbar_SearchIconRight.searchbar_WhiteBackground,
+div.searchbar_SearchAndTitleContainer > svg.searchbar_SearchIconLeft.searchbar_WhiteBackground {
+    color: var(--TTD-Navbar-Dark);
+}
+
+div.searchbar_SearchAndTitleContainer > svg.searchbar_SearchIconLeft,
+div.searchbar_SearchAndTitleContainer > svg.searchbar_SearchIconRight {
+    color: var(--TTD-Navbar-Light);
+}
+
+div.searchbar_SearchAndTitleContainer > input::placeholder {
+    color: var(--TTD-Navbar-SearchBarPlaceHolderText);
+}
+
+div.searchbar_SearchAndTitleContainer > input.gpfocus,
+div.searchbar_SearchAndTitleContainer > input {
+    caret-color: var(--TTD-Navbar-SearchBarCaret);
+}
+
+
+/*online awayOrSnooze ingame*/
+
+div.header_CurrentUserAvatar {
+    margin-right: 5px;
+    margin-left: 5px;
+}
